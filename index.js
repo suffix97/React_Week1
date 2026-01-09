@@ -192,5 +192,5 @@ const App = () => {
     </>
   );
 };
-
+console.log("test");
 ReactDOM.createRoot(document.getElementById("root")).render(<App />);
